@@ -27,6 +27,34 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+django-polls 0.3.11 (2026-12-06)
+================================
+
+New features
+------------
+
+-  (`#652 <https://github.com/kevinbowen777/django-polls/652>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+- : Update django-allauth to 65.22.1
+
+- : Update psycopg to 3.3.9
+
+-  (`#648 <https://github.com/kevinbowen777/django-polls/648>`_): Rewrite GitHub actions with zizmor remediation
+
+-  (`#652 <https://github.com/kevinbowen777/django-polls/652>`_): Update django to 6.1.4
+
+
+Contributor-facing changes
+--------------------------
+
+- : Update coverage to 7.17.5
+
+- : Update gunicorn to 27.0.1
+
 django-polls 0.3.10 (2026-11-11)
 ================================
 
