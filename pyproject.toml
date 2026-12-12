@@ -6,10 +6,10 @@ requires-python = ">=3.12.0"
 dependencies = [
     "Django (==6.1.4)",
     "django-allauth (==65.23.1)",
-    "environs[django] (==15.2.0)",
+    "environs[django] (==15.3.0)",
     "django-extensions (==4.1.0)",
     "whitenoise (==6.12.0)",
-    "psycopg[binary] (==3.3.9)",
+    "psycopg[binary] (==3.3.10)",
     "Pillow (==13.0.0)",
     "gunicorn (==27.0.1)",
     "crispy-bootstrap4 (==2026.2)",
@@ -46,7 +46,7 @@ classifiers = [
 Homepage = "https://github.com/kevinbowen777/django-polls.git"
 Changelog = "https://github.com/kevinbowen777/django-polls/CHANGELOG.rst"
 Repository = "https://github.com/kevinbowen777/django-polls.git"
-Documentation = "file:///docs/html/index.html"
+Documentation = "https://github.com/kevinbowen777/django-polls/docs/html/index.rst"
 
 [tool.poetry]
 package-mode = false
@@ -55,7 +55,7 @@ package-mode = false
 python = ">=3.12.0, <3.16.0"
 
 [tool.poetry.group.dev.dependencies]
-django-debug-toolbar = ">=8.0, <9.0"
+django-debug-toolbar = "9.0.0"
 pre-commit = ">=4.0, <5.0"
 ruff = ">=0.8, <1.0"
 nox = "2026.10.20"
@@ -67,7 +67,7 @@ coverage = { version = ">=7.0.0, <8.0.0", extras = ["toml"] }
 django-coverage-plugin = ">=3.2.0, <3.3.0"
 sphinx = "9.1.0"
 djlint = ">=1.50.0, <1.60.0"
-sphinx-lint = "1.0.2"
+sphinx-lint = "1.1.0"
 factory-boy = "3.3.3"
 werkzeug = ">=3.1, <4.0"
 pyopenssl = ">=26.0, <27.0"
