@@ -4,7 +4,7 @@ import factory
 import factory.fuzzy
 import pytest
 
-from accounts.tests.factories import UserFactory  # noqa: F401
+from accounts.tests.factories import UserFactory  # ruff: ignore[unused-import]
 
 from ..models import Question
 
